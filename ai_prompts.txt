@@ -1,0 +1,45 @@
+AI PROMPTS AND RESPONSES DOCUMENT
+Project: Corporate Intranet Portal
+Developer: Meghana Reddy
+
+Prompt 1: Create a modern Corporate Intranet Portal using React with a sidebar navigation including Dashboard, Employee Directory, Meetings, Tasks, Recognition, Feedback, and Admin Dashboard.
+AI Response: Generated a React application structure with sidebar navigation and multiple routes.
+Modification: Enhanced navigation by adding more modules like Payroll, Training, Attendance, Leave Request, Knowledge Base, and Gallery.
+
+Prompt 2: Design a dashboard with statistics cards showing Employees, Projects, Events, Awards, Departments, and Meetings.
+AI Response: Created card-based UI with sample data.
+Modification: Customized values (Employees: 500, Projects: 35, etc.) and improved layout for better visual clarity.
+
+Prompt 3: Create a Meeting Scheduler with fields for meeting title, date, time, and display upcoming meetings such as Team Sync (15 June 2026), HR Review (18 June 2026), and Project Demo (20 June 2026).
+AI Response: Generated a form with input fields for meeting title, date, and time.
+Modification: Integrated scheduler into dashboard and added “Upcoming Meetings” section.
+
+Prompt 4: Build an Employee Directory with search and profile view.
+AI Response: Generated list of employees with basic details.
+Modification: Added search bar, profile view, and detailed employee information like role, department, email, and phone.
+
+Prompt 5: Create modules for Recognition, Feedback, and Company News.
+AI Response: Generated separate components for each feature.
+Modification: Enhanced Recognition Wall with awards (Employee of the Month, Innovation Award), and added feedback form for user input.
+
+Prompt 6: Create a Gallery section with images, likes, and download options.
+AI Response: Generated a basic gallery layout.
+Modification: Added like buttons, download options, and multiple event cards with dates and engagement counts.
+
+Prompt 7: Build Admin Dashboard with statistics and recent activities.
+AI Response: Generated admin panel UI.
+Modification: Added sections like payroll, attendance, leave requests, and recent activity logs.
+
+Prompt 8: Create Knowledge Base and Training modules.
+AI Response: Generated article-based layout.
+Modification: Added multiple topics (Leave Policy, Work From Home, Code of Conduct) and training courses with enrollment feature.
+
+Prompt 9: Add HR Contact form and Leave Request system.
+AI Response: Generated form UI components.
+Modification: Improved form usability and integrated into navigation.
+
+Prompt 10: Improve overall UI to make it professional and user-friendly.
+AI Response: Suggested layout improvements and spacing.
+Modification: Applied clean UI design, icons, structured sections, and intuitive navigation.
+
+Conclusion: The application was primarily generated using AI prompts and then refined manually to improve UI/UX, feature integration, and completeness. The project covers communication, engagement, and organizational visibility as required.
